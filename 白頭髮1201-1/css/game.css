@@ -33,7 +33,7 @@ body {
   background-repeat: no-repeat;
 }
 body[data-game-role] {
-  background-image: url("../img/Background.png");
+  background-image: url("../img/game-background.png");
 }
 .game-container {
   display: flex;
@@ -635,7 +635,11 @@ body[data-game-role] #gameMessage.is-replay-ready #startButton {
   overflow: visible;
   padding: 20px 24px;
   border: 1px solid rgba(173, 135, 71, 0.9);
-  background: #fff3d69f;
+  background-color: #fff3d69f;
+  background-image: url("../img/fail.png");
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
   box-shadow: 0 8px 24px rgba(48, 36, 25, 0.18);
   color: #302419;
   text-align: center;
